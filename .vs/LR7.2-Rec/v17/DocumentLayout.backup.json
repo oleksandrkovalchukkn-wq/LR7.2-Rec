@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\LR7.2-Rec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\Student\\source\\repos\\LR7.2-Rec\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D8BB38A-01A6-4912-ACA1-0370391259AA}|LR7.2-Rec\\LR7.2-Rec.vcxproj|C:\\Users\\Student\\source\\repos\\LR7.2-Rec\\LR7.2-Rec\\LR7.2-Rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7D8BB38A-01A6-4912-ACA1-0370391259AA}|LR7.2-Rec\\LR7.2-Rec.vcxproj|solutionrelative:LR7.2-Rec\\LR7.2-Rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LR7.2-Rec\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LR7.2-Rec\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-09T11:02:00.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LR7.2-Rec.cpp",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\LR7.2-Rec\\LR7.2-Rec\\LR7.2-Rec.cpp",
+              "RelativeDocumentMoniker": "LR7.2-Rec\\LR7.2-Rec.cpp",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\LR7.2-Rec\\LR7.2-Rec\\LR7.2-Rec.cpp",
+              "RelativeToolTip": "LR7.2-Rec\\LR7.2-Rec.cpp",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAwwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-09T10:58:17.805Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
